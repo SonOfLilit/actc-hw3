@@ -155,6 +155,8 @@ CC-BY-SA-2.0 <a href="//commons.wikimedia.org/wiki/User: Peterfitzgerald" >Peter
 
 <!-- lead -->
 
+<!-- _class: outline-white -->
+
 ## Data Flow
 
 ![bg fit](assets/pod_flow.png)
@@ -191,6 +193,8 @@ CC-BY-SA-2.0 <a href="//commons.wikimedia.org/wiki/User: Peterfitzgerald" >Peter
 
 ---
 
+<!-- _class: outline-white -->
+
 ![bg](assets/bg-blue.svg)
 
 # What can we build upon?
@@ -210,6 +214,8 @@ Distributed Config Store?
 ![bg fit](assets/etcd_vs.png)
 
 ---
+
+<!-- _class: outline-white -->
 
 ![bg](assets/bg-blue.svg)
 
@@ -301,6 +307,8 @@ Slow runtime
 
 ---
 
+<!-- _class: outline-white -->
+
 ![bg](assets/bg-blue.svg)
 
 # Testing
@@ -371,6 +379,8 @@ How to choose good test cases: https://sonoflilit.github.io/testing/#12
 
 ---
 
+<!-- _class: outline-white -->
+
 ![bg](assets/bg-blue.svg)
 
 # Planning
@@ -415,11 +425,15 @@ The more we build, the better we know what we're building. So lets build a bit, 
 
 ---
 
+<!-- _class: outline-white -->
+
 ![bg](assets/bg-gray.svg)
 
 # The POC
 
 ---
+
+<!-- _class: outline-white -->
 
 ![bg](assets/bg-blue.svg)
 
