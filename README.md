@@ -122,7 +122,7 @@ curl -X PUT https://$ORCHESTRATOR/api/apps/v1/namespaces/default/replicasets/hea
 ```
 
 - The system continuously (every five seconds or less) reconciles actual resources with the configuration. If we were to manually delete one of the pods created by the `ReplicaSet` (or it were to naturally stop), soon a new one would be created to replace it.
-- Pods are in the same network and can access each other by name, e.g. in our example, running `curl http://ping:5000` from a `health` container will connect to port 5000 on the ping pod, running `curl http://health:2000` on the ping [`ping`](http://localhost:2000/health) will connect to port 5000 on a health pod chosen by the load balancer.
+- Pods are in the same network and can access each other by name, e.g. in our example, running `curl http://ping:5000` from a `health` container will connect to port 5000 on the ping pod, running `curl http://health-service:2000` on the ping Pod will connect to port 5000 on a health pod chosen by the load balancer.
 - Services are exposed on the host machine at their port (so in our example, running `curl http://localhost:2000/health` on the machine running the orchestrator and containers should connect us to a `health` pod's port 5000).
 - Thread safety \- making many API requests in parallel should never corrupt the program state.
 - Tests \- the project should contain automated tests that convince you the code does what you meant it to do.
